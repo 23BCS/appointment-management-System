@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://23BCS.github.io/appointment-management-System-/",
+  "homepage": "https://github.com/23BCS/appointment-management-System.git",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
